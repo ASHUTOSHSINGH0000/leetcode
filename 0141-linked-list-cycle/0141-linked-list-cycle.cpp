@@ -22,13 +22,12 @@ public:
             start = start -> next ;
             fast = fast -> next -> next ;
 
-            if ( start ==  fast  )
+            if ( start == fast  )
             {
                 return true ;
             }
 
         }
-
         return false ;
     }
 };
