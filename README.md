@@ -427,6 +427,7 @@ A collection of My LeetCode questions !!
 ## Recursion
 |  |
 | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/ASHUTOSHSINGH0000/leetcode/tree/master/0021-merge-two-sorted-lists) |
 | [0050-powx-n](https://github.com/ASHUTOSHSINGH0000/leetcode/tree/master/0050-powx-n) |
 ## Quicksort
 |  |
@@ -503,6 +504,7 @@ A collection of My LeetCode questions !!
 ## Linked List
 |  |
 | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/ASHUTOSHSINGH0000/leetcode/tree/master/0021-merge-two-sorted-lists) |
 | [0141-linked-list-cycle](https://github.com/ASHUTOSHSINGH0000/leetcode/tree/master/0141-linked-list-cycle) |
 | [0876-middle-of-the-linked-list](https://github.com/ASHUTOSHSINGH0000/leetcode/tree/master/0876-middle-of-the-linked-list) |
 <!---LeetCode Topics End-->
